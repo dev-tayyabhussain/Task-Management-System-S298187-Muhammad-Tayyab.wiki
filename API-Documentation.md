@@ -5,6 +5,9 @@ POST /api/auth/register/
   "email": "john@example.com",
   "password": "securepassword123"
 }
+
+***
+
 Login User
 POST /api/auth/login/
 {
@@ -14,6 +17,9 @@ POST /api/auth/login/
     "username": "john_doe"
   }
 }
+
+***
+
 Create Task
 POST /api/tasks/
 {
@@ -24,6 +30,8 @@ POST /api/tasks/
   "due_date": "2025-03-01",
   "project": 2
 }
+
+***
 
 Get All Tasks
 GET /api/tasks/
